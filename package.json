@@ -1,0 +1,28 @@
+{
+  "name": "eid-greeting-site",
+  "version": "1.0.0",
+  "description": "Interactive Eid al-Fitr greeting website with animations and prayer modal",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "eid",
+    "eid-al-fitr",
+    "islamic",
+    "greeting",
+    "animation",
+    "ramadan"
+  ],
+  "author": "Aufa Nabil",
+  "license": "MIT",
+  "dependencies": {
+    "animejs": "^3.2.2"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

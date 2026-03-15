@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid al-Fitr Greeting</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <!-- Decorative hanging strings with stars -->
+        <div class="hanging-decorations">
+            <div class="string string-1"></div>
+            <div class="string string-2"></div>
+            <div class="string string-3"></div>
+            <div class="string string-4"></div>
+            <div class="string string-5"></div>
+        </div>
+
+        <!-- Top Stars -->
+        <div class="stars">
+            <div class="star star-1"></div>
+            <div class="star star-2"></div>
+            <div class="star star-3"></div>
+            <div class="star star-4"></div>
+            <div class="star star-5"></div>
+            <div class="star star-6"></div>
+            <div class="star star-7"></div>
+            <div class="star star-8"></div>
+        </div>
+
+        <!-- Lanterns -->
+        <div class="lanterns">
+            <div class="lantern lantern-1">
+                <div class="lantern-top"></div>
+                <div class="lantern-body">
+                    <div class="lantern-light"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+            <div class="lantern lantern-2">
+                <div class="lantern-top"></div>
+                <div class="lantern-body">
+                    <div class="lantern-light"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+            <div class="lantern lantern-3">
+                <div class="lantern-top"></div>
+                <div class="lantern-body">
+                    <div class="lantern-light"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+            <div class="lantern lantern-4">
+                <div class="lantern-top"></div>
+                <div class="lantern-body">
+                    <div class="lantern-light"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+            <div class="lantern lantern-5">
+                <div class="lantern-top"></div>
+                <div class="lantern-body">
+                    <div class="lantern-light"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+        </div>
+
+        <!-- Crescent Moons -->
+        <div class="moons">
+            <div class="moon moon-1"></div>
+            <div class="moon moon-2"></div>
+            <div class="moon moon-3"></div>
+            <div class="moon moon-4"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <div class="greeting-container">
+                <h1 class="subtitle">SELAMAT MERAYAKAN</h1>
+                <h2 class="main-title">HARI RAYA</h2>
+                <div class="decorative-text">Idul Fitri</div>
+                <p class="message">Mohon Maaf Lahir dan Batin</p>
+            </div>
+
+            <!-- Doa Button -->
+            <button class="doa-button" id="doaBtn">Klik Doa</button>
+
+            <!-- Doa Modal -->
+            <div class="doa-modal" id="doaModal">
+                <div class="doa-modal-content">
+                    <button class="doa-close" id="doaClose">&times;</button>
+                    <div class="doa-text">
+                        <p class="doa-arabic">تَقَبَّلَ اللّٰهُ مِنَّا وَمِنْكُمْ</p>
+                        <p class="doa-indonesian">Mohon maaf lahir dan batin</p>
+                        <p class="doa-additional">Semoga Allah menerima amal ibadah kita semua</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Dari: Aufa Nabil dan sekeluarga</p>
+        </div>
+
+        <!-- Audio for Takbiran -->
+        <audio id="takbiranAudio" style="display:none;"></audio>
+
+        <!-- Clouds Background -->
+        <div class="clouds">
+            <div class="cloud cloud-1"></div>
+            <div class="cloud cloud-2"></div>
+            <div class="cloud cloud-3"></div>
+            <div class="cloud cloud-4"></div>
+            <div class="cloud cloud-5"></div>
+        </div>
+
+        <!-- Mosque -->
+        <div class="mosque-container">
+            <img src="assets/mosque.png" alt="Mosque" class="mosque">
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
+                <rect x="0" y="600" width="1000" height="100" fill="#5c4a47"/>
+                
+                <!-- Left back minaret -->
+                <rect x="120" y="320" width="60" height="280" fill="#d4a574"/>
+                <circle cx="150" cy="320" r="30" fill="#8b3a62"/>
+                <path d="M 150 290 L 165 250 L 150 240 L 135 250 Z" fill="#f5a623"/>
+                <!-- Minaret bands -->
+                <rect x="120" y="360" width="60" height="8" fill="#f5a623"/>
+                <rect x="120" y="420" width="60" height="8" fill="#f5a623"/>
+                <rect x="120" y="480" width="60" height="8" fill="#f5a623"/>
+                <!-- Windows -->
+                <rect x="135" y="390" width="10" height="12" fill="#3d2b4f"/>
+                <rect x="155" y="390" width="10" height="12" fill="#3d2b4f"/>
+                <rect x="135" y="450" width="10" height="12" fill="#3d2b4f"/>
+                <rect x="155" y="450" width="10" height="12" fill="#3d2b4f"/>
+                
+                <!-- Left main minaret -->
+                <rect x="200" y="200" width="75" height="400" fill="#d4a574"/>
+                <circle cx="237.5" cy="200" r="40" fill="#8b3a62"/>
+                <path d="M 237.5 160 L 257 110 L 237.5 95 L 218 110 Z" fill="#f5a623"/>
+                <!-- Minaret bands -->
+                <rect x="200" y="280" width="75" height="10" fill="#f5a623"/>
+                <rect x="200" y="360" width="75" height="10" fill="#f5a623"/>
+                <rect x="200" y="440" width="75" height="10" fill="#f5a623"/>
+                <!-- Windows -->
+                <rect x="220" y="320" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="248" y="320" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="220" y="400" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="248" y="400" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="220" y="480" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="248" y="480" width="12" height="15" fill="#3d2b4f"/>
+                
+                <!-- Left small dome building -->
+                <rect x="300" y="380" width="90" height="220" fill="#d4a574"/>
+                <ellipse cx="345" cy="380" rx="60" ry="80" fill="#8b3a62"/>
+                <circle cx="345" cy="330" r="25" fill="#f5a623"/>
+                <path d="M 345 305 L 358 270 L 345 260 L 332 270 Z" fill="#f5a623"/>
+                <!-- Dome band -->
+                <rect x="300" y="380" width="90" height="8" fill="#f5a623"/>
+                <!-- Windows -->
+                <rect x="320" y="420" width="15" height="18" fill="#3d2b4f"/>
+                <rect x="365" y="420" width="15" height="18" fill="#3d2b4f"/>
+                <rect x="320" y="500" width="15" height="18" fill="#3d2b4f"/>
+                <rect x="365" y="500" width="15" height="18" fill="#3d2b4f"/>
+                
+                <!-- CENTER MAIN BUILDING -->
+                <rect x="400" y="340" width="200" height="260" fill="#d4a574"/>
+                <!-- Main arched entrance -->
+                <path d="M 430 340 Q 430 280 470 280 Q 510 280 510 340" fill="none" stroke="#f5a623" stroke-width="4"/>
+                <path d="M 540 340 Q 540 280 580 280 Q 620 280 620 340" fill="none" stroke="#f5a623" stroke-width="4"/>
+                <!-- Center arches (darker) -->
+                <path d="M 470 340 Q 470 300 510 300 Q 550 300 550 340" fill="#3d2b4f" opacity="0.7"/>
+                <!-- Main entrance door arches -->
+                <path d="M 485 340 Q 485 320 510 320 Q 535 340 535 340" fill="#3d2b4f"/>
+                <path d="M 545 340 Q 545 320 570 320 Q 595 340 595 340" fill="#3d2b4f"/>
+                
+                <!-- Main building windows -->
+                <rect x="420" y="380" width="18" height="22" fill="#3d2b4f"/>
+                <rect x="460" y="380" width="18" height="22" fill="#3d2b4f"/>
+                <rect x="520" y="380" width="18" height="22" fill="#3d2b4f"/>
+                <rect x="560" y="380" width="18" height="22" fill="#3d2b4f"/>
+                
+                <!-- CENTER MAIN LARGE DOME -->
+                <ellipse cx="500" cy="280" rx="130" ry="160" fill="#8b3a62"/>
+                <!-- Dome shading -->
+                <ellipse cx="500" cy="280" rx="110" ry="140" fill="#6d2c4d" opacity="0.4"/>
+                <path d="M 450 260 Q 500 200 550 260" fill="#a84d73" opacity="0.5"/>
+                <!-- Dome top accent -->
+                <ellipse cx="500" cy="100" rx="50" ry="60" fill="#6d2c4d"/>
+                <!-- Main crescent -->
+                <path d="M 490 70 Q 500 45 510 70" fill="none" stroke="#f5a623" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="500" cy="70" r="4" fill="#f5a623"/>
+                
+                <!-- Dome band/ring -->
+                <rect x="400" y="340" width="200" height="12" fill="#f5a623"/>
+                
+                <!-- Right small dome building -->
+                <rect x="610" y="380" width="90" height="220" fill="#d4a574"/>
+                <ellipse cx="655" cy="380" rx="60" ry="80" fill="#8b3a62"/>
+                <circle cx="655" cy="330" r="25" fill="#f5a623"/>
+                <path d="M 655 305 L 668 270 L 655 260 L 642 270 Z" fill="#f5a623"/>
+                <!-- Dome band -->
+                <rect x="610" y="380" width="90" height="8" fill="#f5a623"/>
+                <!-- Windows -->
+                <rect x="630" y="420" width="15" height="18" fill="#3d2b4f"/>
+                <rect x="675" y="420" width="15" height="18" fill="#3d2b4f"/>
+                <rect x="630" y="500" width="15" height="18" fill="#3d2b4f"/>
+                <rect x="675" y="500" width="15" height="18" fill="#3d2b4f"/>
+                
+                <!-- Right main minaret -->
+                <rect x="725" y="200" width="75" height="400" fill="#d4a574"/>
+                <circle cx="762.5" cy="200" r="40" fill="#8b3a62"/>
+                <path d="M 762.5 160 L 782 110 L 762.5 95 L 743 110 Z" fill="#f5a623"/>
+                <!-- Minaret bands -->
+                <rect x="725" y="280" width="75" height="10" fill="#f5a623"/>
+                <rect x="725" y="360" width="75" height="10" fill="#f5a623"/>
+                <rect x="725" y="440" width="75" height="10" fill="#f5a623"/>
+                <!-- Windows -->
+                <rect x="745" y="320" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="773" y="320" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="745" y="400" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="773" y="400" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="745" y="480" width="12" height="15" fill="#3d2b4f"/>
+                <rect x="773" y="480" width="12" height="15" fill="#3d2b4f"/>
+                
+                <!-- Right back minaret -->
+                <rect x="820" y="320" width="60" height="280" fill="#d4a574"/>
+                <circle cx="850" cy="320" r="30" fill="#8b3a62"/>
+                <path d="M 850 290 L 865 250 L 850 240 L 835 250 Z" fill="#f5a623"/>
+                <!-- Minaret bands -->
+                <rect x="820" y="360" width="60" height="8" fill="#f5a623"/>
+                <rect x="820" y="420" width="60" height="8" fill="#f5a623"/>
+                <rect x="820" y="480" width="60" height="8" fill="#f5a623"/>
+                <!-- Windows -->
+                <rect x="835" y="390" width="10" height="12" fill="#3d2b4f"/>
+                <rect x="855" y="390" width="10" height="12" fill="#3d2b4f"/>
+                <rect x="835" y="450" width="10" height="12" fill="#3d2b4f"/>
+                <rect x="855" y="450" width="10" height="12" fill="#3d2b4f"/>
+            </svg>
+                <!-- Background domes (silhouettes) -->
+                <ellipse cx="150" cy="380" rx="80" ry="100" fill="#2d6b5f" opacity="0.4"/>
+                <ellipse cx="1050" cy="390" rx="85" ry="105" fill="#2d6b5f" opacity="0.4"/>
+                
+                <!-- Left back minaret group -->
+                <g id="left-back-minaret">
+                    <!-- Tower -->
+                    <rect x="280" y="280" width="50" height="220" fill="#d4a574" stroke="#c9953c" stroke-width="2"/>
+                    <!-- Minaret top cap -->
+                    <circle cx="305" cy="280" r="25" fill="#5a9d6d"/>
+                    <!-- Minaret decorative ring -->
+                    <ellipse cx="305" cy="280" rx="30" ry="12" fill="#c9a574" opacity="0.8"/>
+                    <!-- Minaret spire -->
+                    <path d="M 305 255 L 315 240 L 305 235 L 295 240 Z" fill="#5a9d6d"/>
+                    <!-- Windows -->
+                    <rect x="295" y="320" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="310" y="320" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="295" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="310" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <!-- Decorative bands -->
+                    <rect x="280" y="300" width="50" height="3" fill="#c9953c"/>
+                    <rect x="280" y="340" width="50" height="3" fill="#c9953c"/>
+                    <rect x="280" y="380" width="50" height="3" fill="#c9953c"/>
+                </g>
+                
+                <!-- Left main minaret -->
+                <g id="left-main-minaret">
+                    <!-- Tower -->
+                    <rect x="350" y="220" width="55" height="280" fill="#d4a574" stroke="#c9953c" stroke-width="2"/>
+                    <!-- Minaret top cap -->
+                    <circle cx="377.5" cy="220" r="30" fill="#5a9d6d"/>
+                    <!-- Minaret decorative ring -->
+                    <ellipse cx="377.5" cy="220" rx="35" ry="14" fill="#c9a574" opacity="0.8"/>
+                    <!-- Minaret spire -->
+                    <path d="M 377.5 185 L 390 165 L 377.5 158 L 365 165 Z" fill="#5a9d6d"/>
+                    <!-- Windows -->
+                    <rect x="365" y="280" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="385" y="280" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="365" y="340" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="385" y="340" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="365" y="400" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="385" y="400" width="10" height="10" fill="#8b6f47"/>
+                    <!-- Decorative bands -->
+                    <rect x="350" y="260" width="55" height="3" fill="#c9953c"/>
+                    <rect x="350" y="320" width="55" height="3" fill="#c9953c"/>
+                    <rect x="350" y="380" width="55" height="3" fill="#c9953c"/>
+                </g>
+                
+                <!-- Left small minaret -->
+                <g id="left-small-minaret">
+                    <!-- Tower -->
+                    <rect x="420" y="320" width="42" height="180" fill="#d4a574" stroke="#c9953c" stroke-width="2"/>
+                    <!-- Minaret top cap -->
+                    <circle cx="441" cy="320" r="22" fill="#5a9d6d"/>
+                    <!-- Minaret spire -->
+                    <path d="M 441 295 L 452 278 L 441 272 L 430 278 Z" fill="#5a9d6d"/>
+                    <!-- Windows -->
+                    <rect x="432" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="450" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <!-- Decorative bands -->
+                    <rect x="420" y="340" width="42" height="2" fill="#c9953c"/>
+                    <rect x="420" y="380" width="42" height="2" fill="#c9953c"/>
+                </g>
+                
+                <!-- CENTER MAIN DOME -->
+                <g id="center-dome">
+                    <!-- Main building base -->
+                    <rect x="450" y="350" width="300" height="150" fill="#d4b896" stroke="#c9953c" stroke-width="2"/>
+                    
+                    <!-- Arched entrance details -->
+                    <path d="M 480 350 Q 480 310 520 310 Q 560 310 560 350" fill="none" stroke="#c9953c" stroke-width="2.5"/>
+                    <path d="M 590 350 Q 590 310 630 310 Q 670 310 670 350" fill="none" stroke="#c9953c" stroke-width="2.5"/>
+                    <path d="M 700 350 Q 700 310 740 310 Q 780 310 780 350" fill="none" stroke="#c9953c" stroke-width="2.5"/>
+                    
+                    <!-- Windows on main building -->
+                    <rect x="490" y="370" width="12" height="12" fill="#8b6f47"/>
+                    <rect x="520" y="370" width="12" height="12" fill="#8b6f47"/>
+                    <rect x="550" y="370" width="12" height="12" fill="#8b6f47"/>
+                    <rect x="630" y="370" width="12" height="12" fill="#8b6f47"/>
+                    <rect x="660" y="370" width="12" height="12" fill="#8b6f47"/>
+                    <rect x="690" y="370" width="12" height="12" fill="#8b6f47"/>
+                    <rect x="720" y="370" width="12" height="12" fill="#8b6f47"/>
+                    
+                    <!-- Decorative arched gallery -->
+                    <g>
+                        <ellipse cx="600" cy="350" rx="150" ry="40" fill="#c9a574" opacity="0.6"/>
+                        <path d="M 485 350 Q 485 330 520 320 Q 555 315 600 315 Q 645 315 680 320 Q 715 330 715 350" fill="none" stroke="#c9953c" stroke-width="2"/>
+                    </g>
+                    
+                    <!-- Large center dome -->
+                    <ellipse cx="600" cy="260" rx="140" ry="160" fill="#5a9d6d" stroke="#4a8d5d" stroke-width="3"/>
+                    
+                    <!-- Dome shading for 3D effect -->
+                    <ellipse cx="600" cy="260" rx="120" ry="140" fill="#4a8d5d" opacity="0.3"/>
+                    <path d="M 560 230 Q 600 200 640 230" fill="#6bad7d" opacity="0.5"/>
+                    
+                    <!-- Dome top accent -->
+                    <ellipse cx="600" cy="100" rx="45" ry="50" fill="#4a8d5d"/>
+                    
+                    <!-- Crescent on top -->
+                    <g id="crescent">
+                        <path d="M 595 75 Q 600 60 605 75" fill="none" stroke="#f5d76e" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M 598 70 L 602 70" fill="none" stroke="#f5d76e" stroke-width="4" stroke-linecap="round"/>
+                    </g>
+                </g>
+                
+                <!-- Right small minaret -->
+                <g id="right-small-minaret">
+                    <!-- Tower -->
+                    <rect x="738" y="320" width="42" height="180" fill="#d4a574" stroke="#c9953c" stroke-width="2"/>
+                    <!-- Minaret top cap -->
+                    <circle cx="759" cy="320" r="22" fill="#5a9d6d"/>
+                    <!-- Minaret spire -->
+                    <path d="M 759 295 L 770 278 L 759 272 L 748 278 Z" fill="#5a9d6d"/>
+                    <!-- Windows -->
+                    <rect x="750" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="768" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <!-- Decorative bands -->
+                    <rect x="738" y="340" width="42" height="2" fill="#c9953c"/>
+                    <rect x="738" y="380" width="42" height="2" fill="#c9953c"/>
+                </g>
+                
+                <!-- Right main minaret -->
+                <g id="right-main-minaret">
+                    <!-- Tower -->
+                    <rect x="797" y="220" width="55" height="280" fill="#d4a574" stroke="#c9953c" stroke-width="2"/>
+                    <!-- Minaret top cap -->
+                    <circle cx="824.5" cy="220" r="30" fill="#5a9d6d"/>
+                    <!-- Minaret decorative ring -->
+                    <ellipse cx="824.5" cy="220" rx="35" ry="14" fill="#c9a574" opacity="0.8"/>
+                    <!-- Minaret spire -->
+                    <path d="M 824.5 185 L 837 165 L 824.5 158 L 812 165 Z" fill="#5a9d6d"/>
+                    <!-- Windows -->
+                    <rect x="813" y="280" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="833" y="280" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="813" y="340" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="833" y="340" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="813" y="400" width="10" height="10" fill="#8b6f47"/>
+                    <rect x="833" y="400" width="10" height="10" fill="#8b6f47"/>
+                    <!-- Decorative bands -->
+                    <rect x="797" y="260" width="55" height="3" fill="#c9953c"/>
+                    <rect x="797" y="320" width="55" height="3" fill="#c9953c"/>
+                    <rect x="797" y="380" width="55" height="3" fill="#c9953c"/>
+                </g>
+                
+                <!-- Right back minaret group -->
+                <g id="right-back-minaret">
+                    <!-- Tower -->
+                    <rect x="870" y="280" width="50" height="220" fill="#d4a574" stroke="#c9953c" stroke-width="2"/>
+                    <!-- Minaret top cap -->
+                    <circle cx="895" cy="280" r="25" fill="#5a9d6d"/>
+                    <!-- Minaret decorative ring -->
+                    <ellipse cx="895" cy="280" rx="30" ry="12" fill="#c9a574" opacity="0.8"/>
+                    <!-- Minaret spire -->
+                    <path d="M 895 255 L 905 240 L 895 235 L 885 240 Z" fill="#5a9d6d"/>
+                    <!-- Windows -->
+                    <rect x="885" y="320" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="900" y="320" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="885" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <rect x="900" y="360" width="8" height="8" fill="#8b6f47"/>
+                    <!-- Decorative bands -->
+                    <rect x="870" y="300" width="50" height="3" fill="#c9953c"/>
+                    <rect x="870" y="340" width="50" height="3" fill="#c9953c"/>
+                    <rect x="870" y="380" width="50" height="3" fill="#c9953c"/>
+                </g>
+                
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
